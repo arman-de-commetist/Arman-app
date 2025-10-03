@@ -1,0 +1,41 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background-color: #f7f8fc;
+  color: #333;
+}
+
+header,
+footer {
+  background-color: #0078ff;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+main {
+  max-width: 700px;
+  margin: 40px auto;
+  background: white;
+  padding: 20px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  margin: 0;
+}
+
+h2 {
+  color: #0078ff;
+}
+
+ul {
+  list-style-type: "👉 ";
+  padding-left: 20px;
+}
+
+footer p {
+  margin: 0;
+  font-size: 14px;
+}
